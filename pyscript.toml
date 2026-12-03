@@ -1,0 +1,6 @@
+packages = []
+
+[files]
+"./dwg.py" = "./dwg.py"
+"./beasts.py" = "./beasts.py"
+"./words.txt" = "./words.txt"
