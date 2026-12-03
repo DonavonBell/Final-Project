@@ -11,20 +11,20 @@ Guess the secret words to defeat dungeon beasts before your HP hits zero!
 3. Wrong guesses cost **HP**. Defeat every beast with HP left to win!
 
 ## Changelog
-Update V0.2
-#V0.2Changes
-#Changes include 6 new beasts and a rework in word balnce including addind around 30 more words of various sizes.
-#Added an intro screen with instructions of how to play
-#Reworded the difficulty text
-#Fixed the reveals to work with other lengths
-#Lowered health to 40
-#added a random dmg system so beasts can deal dmg in a range scaling with the harder beasts
-#easy is now 3 beasts, medium is now 4 beasts and hard is 5
-#reworked how beasts are chosen
-#Beasts are now assigned a tier
-#each difficulty now choses X amount of beasts from each tier 
-#this avoids a issue where adding more beasts would dilute the pool of beasts causing some runs to have to many hard or to many easy
-#added 9 more new defeat texts for defeating beasts 
+- Update V0.2
+- #V0.2Changes
+- #Changes include 6 new beasts and a rework in word balnce including addind around 30 more words of various sizes.
+- #Added an intro screen with instructions of how to play
+- #Reworded the difficulty text
+- #Fixed the reveals to work with other lengths
+- #Lowered health to 40
+- #added a random dmg system so beasts can deal dmg in a range scaling with the harder beasts
+- #easy is now 3 beasts, medium is now 4 beasts and hard is 5
+- #reworked how beasts are chosen
+- #Beasts are now assigned a tier
+- #each difficulty now choses X amount of beasts from each tier 
+- #this avoids a issue where adding more beasts would dilute the pool of beasts causing some runs to have to many hard or to many easy
+- #added 9 more new defeat texts for defeating beasts 
    
 ---
 
