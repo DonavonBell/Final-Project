@@ -1,0 +1,11 @@
+bard
+dice
+doom
+fang
+gold
+heal
+lore
+mage
+ogre
+rune
+fire
