@@ -39,8 +39,8 @@ Guess the secret words to defeat dungeon beasts before your HP hits zero!
 ---
 
 ## Videos
-[WalkThorughNOT YET RECORDED!!
-[DemoNOT YET RECORDED!!
+[WalkThorugh](https://youtu.be/ayx2BKdY29A)
+[Demo](https://youtu.be/3oWSwf6226E)
 
 ## Citations
 All beast art was found on [ASCII Art Archive](https://www.asciiart.eu/):
