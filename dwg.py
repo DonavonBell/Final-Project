@@ -73,7 +73,7 @@ def get_difficulty():
             return "medium"
         if choice in ("h", "hard"):
             return "hard"
-        print("Invalid choice. Please type (e)asy, (m)edium, or (h)ard.")
+        print("           Invalid choice. Please type (e)asy, (m)edium, or (h)ard.")
 
 
 def choose_beasts(difficulty):
