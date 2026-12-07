@@ -152,7 +152,7 @@ def play_round(beast_func, current_hp, used_words, word_file="words.txt"):
 
         if "_" not in display:
             print(f"{random.choice(defeat_messages)} The word was {secret_word.upper()}.\n")
-            input("Press any key to continue")
+            input("Press enter to continue")
             return current_hp, round_wrong, round_hints
 
         raw_guess = input(f"Guess a letter or type hint ({hint_cost} HP): ")
