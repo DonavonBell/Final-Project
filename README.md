@@ -25,7 +25,18 @@ Update V0.2
 #each difficulty now choses X amount of beasts from each tier 
 #this avoids a issue where adding more beasts would dilute the pool of beasts causing some runs to have to many hard or to many easy
 #added 9 more new defeat texts for defeating beasts 
-   
+
+Update V0.3
+#V0.3 Changes
+#Added 10 lines of text each for when player hits beast and beast hits player
+#After defeating a beast will now ask to press any key to move on.
+#lowerd health to 30
+#Added a hint system which reveals a letter and cost 5 stacking hp to use
+#updated play again logic so it dosnt close on typo 
+#filterd out correct guesses and hints from the display so it only shows wrong guesses
+#reordered code in dwg.py to be more in line with how it runs
+#added a run summory box showing Difficulty, Beasts Defeated, Remaining HP, Wrong Guesses and Hints Used
+
 ---
 
 ## Videos

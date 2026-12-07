@@ -2,8 +2,8 @@
 # Task: Escape the Dungeon (Word Game)
 # Author: -->Donavon Bell<--
 # Date: -->11/27/2026<--
-# Last update 12/2/2026
-# Version V0.2
+# Last update 12/6/2026
+# Version V0.3
 # Filename: main.py
 # Folder: Final_Project_Donavon_Bell
 #########################################################
@@ -21,6 +21,16 @@
 #this avoids a issue where adding more beasts would dilute the pool of beasts causing some runs to have to many hard or to many easy
 #added 9 more new defeat texts for defeating beasts 
 ########################################################
+#V0.3 Changes
+#Added 10 lines of text each for when player hits beast and beast hits player
+#After defeating a beast will now ask to press any key to move on.
+#lowerd health to 30
+#Added a hint system which reveals a letter and cost 5 stacking hp to use
+#updated play again logic so it dosnt close on typo 
+#filterd out correct guesses and hints from the display so it only shows wrong guesses
+#reordered code in dwg.py to be more in line with how it runs
+#added a run summory box showing Difficulty, Beasts Defeated, Remaining HP, Wrong Guesses and Hints Used
+########################################################
 
 from dwg import get_difficulty, choose_beasts, title_card
 
@@ -35,11 +45,14 @@ def main():
         difficulty = get_difficulty()
         choose_beasts(difficulty)
 
-        again = input("Play again? (y/n): ").strip().lower()
-        if again not in ("y", "yes"):
-            print("Thanks for playing!")
-            break
-        
+        while True:
+            again = input("Play again? (y/n): ").strip().lower()
+            if again in ("y", "yes"):
+                break
+            if again in ("n", "no"):
+                print("Thanks for playing!")
+                return
+            print("Invalid choice. Please type y or n.")
 
 
 if __name__ == "__main__":
@@ -50,7 +63,6 @@ if __name__ == "__main__":
     #rng events system -easy
     #more beasts - easy
     #beasts health bar - hard
-    #hints - hard
     #some amount of story - easy
     #balance - a lot of testing
     #Finishing word list including maybe adding a themed one and full random one - easy to hard
